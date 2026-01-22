@@ -1,0 +1,104 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+venv/
+env/
+ENV/
+
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+
+.coverage
+coverage.xml
+htmlcov/
+*.log
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# VS Code
+# =========================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Docker / Compose
+# =========================
+*.pid
+docker-compose.override.yml
+
+# =========================
+# Airflow (Docker Compose)
+# =========================
+orchestration/logs/
+orchestration/plugins/__pycache__/
+orchestration/dags/__pycache__/
+orchestration/tmp/
+orchestration/airflow.cfg
+airflow.db
+webserver_config.py
+
+# =========================
+# Data / Raw files (NO versionar datos pesados)
+# =========================
+data/
+raw/
+staging_data/
+*.parquet
+*.sqlite
+*.db
+
+# Si querés versionar un CSV chico de ejemplo,
+# sacalo de data/ y ponelo en docs/ o en un sample/ controlado.
+
+# =========================
+# Secrets (AWS / DB / general)
+# =========================
+.env
+.env.*
+!.env.example
+
+# AWS credentials (no versionar)
+.aws/
+**/credentials
+**/config
+
+# Keys / certs
+*.pem
+*.key
+*.pfx
+
+# =========================
+# Reports / artifacts
+# =========================
+dist/
+build/
+*.egg-info/
+
+# =========================
+# (Opcional) Infra as Code (si luego usás Terraform)
+# =========================
+*.tfstate
+*.tfstate.*
+.terraform/
